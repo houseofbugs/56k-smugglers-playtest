@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/License-Proprietary%20%7C%20No%20AI%20Training-D93829?style=for-the-badge" alt="Proprietary - No AI Training" />
 </p>
 
-> **56K Smugglers** is a 2-6 player co-op PvE extraction arena FPS blending crispy **Unreal Tournament 2004** movement and weapon combos with authentic **2001 dial-up / Win98 / Kazaa** chaos. This public repository distributes **official Windows x64 playtest installers and delta patches only** (zero source code).
+> **56K Smugglers** is a 2-6 player co-op PvE extraction arena FPS blending crispy **Unreal Tournament 2004** movement and weapon combos with authentic **2001 dial-up / Desktop OS 98 / KaZoop** chaos. This public repository distributes **official Windows x64 playtest installers and delta patches only** (zero source code).
 
 ### Play With Us on the GDG Discord
 
@@ -19,17 +19,17 @@ Come hang out in the **[Grumpy Dogs Gaming (GDG) Discord](https://discord.gg/EYR
 ---
 
 <p align="center">
-  <img src="media/banner_download.png" alt="01 // Playtest Download & Kazaa Auto-Updater" width="100%" />
+  <img src="media/banner_download.png" alt="01 // Playtest Download & KaZoop Auto-Updater" width="100%" />
 </p>
 
 ### 1-Click Install & Automatic Delta Updates
 
 1. Open the **[Latest Playtest Release](https://github.com/houseofbugs/56k-smugglers-playtest/releases/latest)** and download **`56K_Smugglers_Setup.exe`**.
 2. Run **`56K_Smugglers_Setup.exe`** once. It installs the self-contained **56K Smugglers Supernode Updater** (`56K_Launcher.exe`) alongside the game and creates **Desktop** and **Start Menu** shortcuts (zero `.NET` or extra runtime downloads required).
-3. Launch **56K Smugglers** from your shortcut anytime. The 2001 Kazaa-styled launcher checks GitHub Releases for small **Velopack binary delta patches**, applies updates atomically, and waits cleanly on screen so you can click **Launch Game**, **Check Again**, or **Exit** (with an optional unchecked-by-default **Auto-launch when up to date** toggle).
+3. Launch **56K Smugglers** from your shortcut anytime. The 2001 KaZoop-styled launcher checks GitHub Releases for small **Velopack binary delta patches**, applies updates atomically, and waits cleanly on screen so you can click **Launch Game**, **Check Again**, or **Exit** (with an optional unchecked-by-default **Auto-launch when up to date** toggle).
 
 <p align="center">
-  <img src="media/shot_kazaa_launcher.png" alt="56K Smugglers 2001 Kazaa Supernode Auto-Updater Launcher" width="620" />
+  <img src="media/shot_kazaa_launcher.png" alt="56K Smugglers 2001 KaZoop Supernode Auto-Updater Launcher" width="620" />
 </p>
 
 > **Windows SmartScreen Note:** Playtest builds are currently unsigned. If Windows Defender SmartScreen prompts on first install, click **More info -> Run anyway**.
@@ -42,15 +42,15 @@ Come hang out in the **[Grumpy Dogs Gaming (GDG) Discord](https://discord.gg/EYR
 
 ### Live Playtest Screenshots
 
-| UT2004 HyperBlast Chrome Menu | The Basement Rig (Co-op Command Hub) |
+| TurboChrome Menu | The Basement Rig (Co-op Command Hub) |
 | :---: | :---: |
 | ![Main Menu](media/shot_main_menu.png) | ![Basement Hub](media/shot_basement_hub.png) |
-| **Vault Extraction, Jump Pads & Antivirus AI** | **Kazaa Lite++ Post-Night Transfer Receipt** |
-| ![Vault Combat](media/shot_vault_enemies.png) | ![Kazaa Transfer Receipt](media/shot_kazaa_receipt.png) |
+| **Vault Extraction, Jump Pads & Antivirus AI** | **KaZoop Lite++ Post-Night Transfer Receipt** |
+| ![Vault Combat](media/shot_vault_enemies.png) | ![KaZoop Transfer Receipt](media/shot_kazaa_receipt.png) |
 
 ### What Is In The Playtest
-- **5 Escalating Arena Maps + Endless Overclocked Cycles:** *LAN Warehouse*, *Geocities Spire*, *Firewall Bunker*, *Kazaa Supernode*, and *Mainframe Icebox* with baked jump pads, skybridges, and drop-downs.
-- **10-Slot UT2004-Inspired Arsenal + Trojan Tripmines:** Dial-Up Shock Rifle (with live Shock Combos), Tractor-Modem Beam (grab & yeet loot, drones, or caged teammates), Compressed-Air Blaster, CD-R Flak Cannon, Malware Bio Rifle, Overclocked Minigun, Packet Rocket Launcher, T1 Lightning Railgun (3x scope), and the jackpot Overclocked Defrag BFG.
+- **5 Escalating Arena Maps + Endless Overclocked Cycles:** *LAN Warehouse*, *GeoPlazas Orbital Spire*, *Firewall Bunker*, *KaZoop Supernode*, and *Mainframe Icebox* with baked jump pads, skybridges, and drop-downs.
+- **10-Slot Arena Arsenal + Trojan Tripmines:** Dial-Up Shock Rifle (with live Shock Combos), Tractor-Modem Beam (grab & yeet loot, drones, or caged teammates), Compressed-Air Blaster, CD-R Flak Cannon, Malware Bio Rifle, Overclocked Minigun, Packet Rocket Launcher, T1 Lightning Railgun (3x scope), and the jackpot Overclocked Defrag DFG.
 - **Vertical Antivirus AI:** *Bandwidth Leeches* (agile jet-hop + jump-pad launchers), *Quarantine Wardens* (telegraphed lock-on cage + ballistic jump-pad slam), and hover-climbing *Defrag Crushers*.
 - **The Basement Rig Hub:** Basketball hoop + scoreboard, soda can pyramid, floppy stacks, boombox with Y2K tracks, Warez Terminal upgrades, and Warez Wardrobe translucent shells.
 - **Multi-Aspect Native Support:** Crisp 4:3, 16:9, 21:9, and 32:9 ultrawide HUD/FOV scaling with Hor+ calibration and configurable ultrawide HUD width.
@@ -70,7 +70,7 @@ Come hang out in the **[Grumpy Dogs Gaming (GDG) Discord](https://discord.gg/EYR
 | Action | Keys | Notes |
 | :--- | :--- | :--- |
 | **Move / Double-Jump / Dodge** | `WASD` / `Space` x2 / `Shift` or Double-Tap | UT2004 air control + directional dodge-jump |
-| **Weapons & Tripmines** | `1`-`9`, `0` (BFG), `G` (Tripmine), Scroll / `Q` | LMB primary fire, RMB alt-fire (Shock Orb, Yeet, 3x Scope) |
+| **Weapons & Tripmines** | `1`-`9`, `0` (DFG), `G` (Tripmine), Scroll / `Q` | LMB primary fire, RMB alt-fire (Shock Orb, Yeet, 3x Scope) |
 | **Interact / Warez Terminal** | `E` / `B` | Open Cursed `.exe` crates, kiosks, Boombox, and Hub Terminal |
 | **Quarantine Cage Breakout** | Mash `Space` or `E` | Triggers Force-Quit EMP knockback + 8s Firewall Immunity |
 | **Reboot Bad Driver Curse** | Mash `R` (6 times) | Clears 240p software renderer / stereo audio swap early |
