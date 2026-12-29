@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://discord.gg/EYRQv8bT7X"><img src="https://img.shields.io/badge/Join%20the%20GDG%20Discord-Squad%20Up%20%26%20Playtest-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the GDG Discord" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=for-the-badge&logo=windows" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Channel-Public%20Playtest-18E0FF?style=for-the-badge" alt="Public Playtest" />
   <img src="https://img.shields.io/badge/Networking-LAN%20%2B%20WAN%20Room%20Codes-FFA41B?style=for-the-badge" alt="LAN + WAN Room Codes" />
@@ -10,6 +11,10 @@
 </p>
 
 > **56K Smugglers** is a 2-6 player co-op PvE extraction arena FPS blending crispy **Unreal Tournament 2004** movement and weapon combos with authentic **2001 dial-up / Win98 / Kazaa** chaos. This public repository distributes **official Windows x64 playtest installers and delta patches only** (zero source code).
+
+### Play With Us on the GDG Discord
+
+Come hang out in the **[Grumpy Dogs Gaming (GDG) Discord](https://discord.gg/EYRQv8bT7X)** to squad up for co-op runs, share live **6-character WAN Room Codes**, playtest directly with the devs, and drop bug reports or feature ideas! You can also jump straight into Discord anytime from the **GDG Discord** button inside the 56K Smugglers launcher.
 
 ---
 
