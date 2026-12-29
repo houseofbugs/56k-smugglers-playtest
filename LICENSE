@@ -1,0 +1,60 @@
+PROPRIETARY SOFTWARE LICENSE AND PLAYTEST TERMS
+56K Smugglers
+
+Copyright (c) 2026 Grumpy Dogs Gaming (Timothy Hoogland). All Rights Reserved.
+
+1. Ownership and Reservation of Rights
+This software, including all source code, compiled binaries, installers, launcher
+executables, 3D models, textures, shaders, animations, audio recordings, music,
+voice lines, UI graphics, text, documentation, and accompanying media (collectively,
+the "Software"), is the exclusive proprietary intellectual property of Grumpy Dogs
+Gaming (Timothy Hoogland) ("Licensor"). All rights not expressly granted below are
+strictly reserved by Licensor.
+
+2. Limited Playtest License
+Licensor grants you a limited, personal, non-exclusive, non-transferable,
+non-sublicensable, revocable license to download, install, and run unmodified
+official playtest builds of the Software solely on your personal computer for
+private, non-commercial playtesting and providing feedback to Licensor.
+
+3. Strict Prohibitions (No Copying, Redistribution, or Reverse Engineering)
+Except as expressly permitted in Section 2 or required by mandatory applicable law,
+you may NOT:
+  (a) Copy, clone, fork, mirror, re-host, distribute, publish, rent, lease, lend,
+      sublicense, or sell the Software or any portion thereof;
+  (b) Modify, adapt, translate, or create derivative works based on the Software
+      or any of its assets;
+  (c) Reverse engineer, decompile, disassemble, unpack, rip, or extract source code,
+      scripts, 3D models, textures, shaders, audio clips, or other assets from the
+      Software or its installers/packages;
+  (d) Use the Software, its name, logos, or assets for any commercial purpose
+      without prior written permission from Licensor.
+
+4. Strict Prohibition on Scraping, Data Mining, and AI / Machine Learning Training
+You may NOT scrape, crawl, harvest, index, archive, or perform text and data mining
+on any part of the Software, its source code, compiled binaries, artwork, 3D models,
+textures, audio, text, screenshots, or documentation, nor may you ingest, include in
+any dataset, or use any part of the Software to train, fine-tune, evaluate, prompt-tune,
+or develop any artificial intelligence, machine learning, generative media, or large
+language model system (whether commercial, open-source, or academic).
+
+Licensor expressly reserves all Text and Data Mining (TDM) rights worldwide, including
+without limitation under Article 4 of Directive (EU) 2019/790 (the European Union
+Copyright in the Digital Single Market Directive) and any equivalent laws in any
+jurisdiction.
+
+5. Third-Party Open-Source Components
+Certain bundled third-party components remain subject to their respective open-source
+licenses and are NOT restricted by Sections 1-4 beyond the terms of those licenses:
+  - Embedded UI Fonts: Oxanium, Exo 2, and Share Tech Mono, licensed under the
+    SIL Open Font License 1.1 (OFL-1.1).
+  - Auto-Updater & Runtime Libraries: Velopack (MIT License) and .NET Runtime
+    components (MIT License).
+
+6. Termination and Disclaimer
+Licensor may revoke this playtest license at any time. Upon termination, you must
+cease using and delete all playtest copies of the Software. THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
